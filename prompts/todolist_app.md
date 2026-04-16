@@ -10,6 +10,7 @@ use semantic versioning to track the project
 - [ ] How does normal todo list order and store the sequence of todo items
 how does atlassian jira order story
 - [ ] How can I implement a Nested Draggable Tree in React? I need to support a parent-child hierarchy where users can drag items to reorder them or nest them under other items.
+- [ ] able to add resursive todo
 - [ ] add unit tests
 
 

@@ -73,3 +73,7 @@ GraphQL for VSCode # GraphQL syntax highlighting, linting, auto-complete, and mo
 Cline # Autonomous coding agent right in your IDE, capable of creating/editing files, running commands, using the browser, and more with your permission every step of the way.
 
 markdownlint # Markdown linting and style checking for Visual Studio Code
+
+Markdown PDF # Export markdown to PDF, HTML, PNG, or JPEG using Markdown-it
+# markdown-pdf.convertOnSave
+# Enable Auto convert on save. To apply the settings, you need to restart Visual Studio Code
