@@ -160,3 +160,10 @@ wireguard:
     Mac:
         brew install wireguard-tools
 
+wget
+    Mac:
+        brew install wget
+
+mise:
+    Mac:
+        brew install mise

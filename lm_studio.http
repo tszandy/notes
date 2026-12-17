@@ -1,0 +1,73 @@
+@baseurl = http://localhost:1234
+
+###
+GET {{baseurl}}/v1/models
+
+### query
+POST {{baseurl}}/v1/chat/completions
+Content-Type: application/json
+
+{
+  "model": "google/gemma-4-e4b",
+  "messages": [
+    {
+      "role": "user",
+      "content": "What is the capital of France?"
+    }
+  ]
+}
+### query with history
+POST {{baseurl}}/v1/chat/completions
+Content-Type: application/json
+
+{
+  "model": "google/gemma-4-e4b",
+  "messages": [
+    {
+      "role": "user",
+      "content": "What is the capital of France?"
+    },
+    {
+      "role": "assistant",
+      "content": "The capital of France is Paris."
+    },
+    {
+      "role": "user",
+      "content": "What is the population of Paris?"
+    }
+  ]
+}
+
+### ### query with history minimal reasoning
+POST {{baseurl}}/v1/chat/completions
+Content-Type: application/json
+
+{
+  "model": "google/gemma-4-e4b",
+  "messages": [
+    {
+      "role": "user",
+      "content": "What is the capital of France?"
+    },
+    {
+      "role": "assistant",
+      "content": "The capital of France is Paris."
+    },
+    {
+      "role": "user",
+      "content": "What is the population of Paris?"
+    }
+  ],
+  "reasoning": {
+    "type": "minimal"
+  }
+}
+
+###
+POST {{baseurl}}/v1/embeddings
+Content-Type: application/json
+
+{
+  "model": "text-embedding-3-small",
+  "input": "The quick brown fox jumps over the lazy dog."
+}
